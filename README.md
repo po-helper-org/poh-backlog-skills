@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Слой гигиены беклога не развивается с 19.10.2026 и не подключён к агентам.
+>
+> **Куда смотреть теперь:**
+> - [poh-sprint-agent](https://github.com/po-helper-org/poh-sprint-agent) — ИИ-агент спринта
+> - [poh-sprint-agents](https://github.com/po-helper-org/poh-sprint-agents) — навыки агентов спринта
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-backlog-skills
 
 Решающий слой гигиены беклога. Решает и помнит; в трекер не ходит.
